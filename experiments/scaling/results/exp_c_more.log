@@ -1,0 +1,1 @@
+{"family": "bernoulli", "D": 200, "P": 66, "method": "laplace", "n": 8, "K": 12, "wall": 2105.951136500109, "min_ess": 2.009191076589307, "max_rhat": 59.13602056208186, "divergences": 501, "error": null}

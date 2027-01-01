@@ -1,0 +1,7 @@
+Nested design (C = 1, k = 200, m = 5, p = 2), theta = theta_true, exact log p(y|theta) by
+100-point Gauss-Hermite quadrature per group. IS: n = 4096, K = 6, Gaussian proposal.
+
+family     D    truth       IS - truth   LA - truth   LA error per latent
+bernoulli  200  -670.485    -0.003       -0.761       -0.0038
+negbin     200  -1669.753   -0.002       -0.769       -0.0038
+poisson    200  -1539.183   -0.138       -0.258       -0.0013

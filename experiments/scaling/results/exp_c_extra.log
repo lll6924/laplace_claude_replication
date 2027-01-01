@@ -1,0 +1,16 @@
+{"family": "bernoulli", "D": 800, "P": 3, "method": "full", "n": 8, "K": 4, "wall": 2.608361874939874, "min_ess": 1116.1055584068863, "max_rhat": 1.0011859148598456, "divergences": 0, "error": null}
+{"family": "bernoulli", "D": 800, "P": 3, "method": "laplace", "n": 8, "K": 4, "wall": 15.345958333928138, "min_ess": 2113.7090464444655, "max_rhat": 1.0010348896103198, "divergences": 0, "error": null}
+{"family": "bernoulli", "D": 800, "P": 3, "method": "pm", "n": 8, "K": 4, "wall": 136.1801509577781, "min_ess": 5688.060450229513, "max_rhat": 0.999560839896564, "divergences": 0, "error": null}
+{"family": "bernoulli", "D": 800, "P": 3, "method": "qmc", "n": 64, "K": 4, "wall": 35.14695674995892, "min_ess": 2846.4404474492267, "max_rhat": 1.0005105134595111, "divergences": 0, "error": null}
+{"family": "bernoulli", "D": 3200, "P": 3, "method": "full", "n": 8, "K": 4, "wall": 12.810409708181396, "min_ess": 1296.8016506841602, "max_rhat": 1.0034306551914167, "divergences": 0, "error": null}
+{"family": "bernoulli", "D": 3200, "P": 3, "method": "laplace", "n": 8, "K": 4, "wall": 55.477617083117366, "min_ess": 3527.2201262107615, "max_rhat": 1.0001911977466986, "divergences": 0, "error": null}
+{"family": "bernoulli", "D": 3200, "P": 3, "method": "pm", "n": 8, "K": 4, "wall": 596.7389709171839, "min_ess": 2.008045979753287, "max_rhat": 357.25500252613097, "divergences": 1000, "error": null}
+{"family": "bernoulli", "D": 3200, "P": 3, "method": "qmc", "n": 64, "K": 4, "wall": 141.165902875131, "min_ess": 3028.3982580257302, "max_rhat": 0.9999613234732325, "divergences": 0, "error": null}
+{"family": "poisson", "D": 800, "P": 3, "method": "full", "n": 8, "K": 4, "wall": 1.9031146669294685, "min_ess": 813.7233308649951, "max_rhat": 1.0045465229790531, "divergences": 0, "error": null}
+{"family": "poisson", "D": 800, "P": 3, "method": "laplace", "n": 8, "K": 4, "wall": 12.117993958061561, "min_ess": 3219.819895746269, "max_rhat": 1.001704531935446, "divergences": 0, "error": null}
+{"family": "poisson", "D": 800, "P": 3, "method": "pm", "n": 8, "K": 4, "wall": 121.84250074997544, "min_ess": 8675.058322445051, "max_rhat": 0.9998773195545899, "divergences": 0, "error": null}
+{"family": "poisson", "D": 800, "P": 3, "method": "qmc", "n": 64, "K": 4, "wall": 26.751818042015657, "min_ess": 3243.782540573107, "max_rhat": 1.0004103223756302, "divergences": 0, "error": null}
+{"family": "poisson", "D": 3200, "P": 3, "method": "full", "n": 8, "K": 4, "wall": 8.583350374829024, "min_ess": 1398.7301716058532, "max_rhat": 1.0018320132558398, "divergences": 0, "error": null}
+{"family": "poisson", "D": 3200, "P": 3, "method": "laplace", "n": 8, "K": 4, "wall": 49.54282066691667, "min_ess": 3088.5750090626625, "max_rhat": 1.0004964607791575, "divergences": 0, "error": null}
+TIMEOUT poisson 3200 1 pm
+{"family": "poisson", "D": 3200, "P": 3, "method": "qmc", "n": 64, "K": 4, "wall": 411.04555666679516, "min_ess": 3213.6757404779255, "max_rhat": 1.000111875041681, "divergences": 0, "error": null}

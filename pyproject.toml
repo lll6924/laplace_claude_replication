@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "laplace"
+version = "0.1.0"
+description = "Unbiased marginal-likelihood estimators for latent Gaussian models in JAX: Laplace/Newton proposals, pseudo-marginal, QMC and RQMC"
+readme = "README.md"
+requires-python = ">=3.10"
+# sparse-cholesky lives in ../mixedjax for now: pip install -e ../mixedjax
+dependencies = ["jax>=0.4.30", "numpy", "scipy", "sparse-cholesky"]
+
+[project.optional-dependencies]
+numpyro = ["numpyro>=0.15"]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
